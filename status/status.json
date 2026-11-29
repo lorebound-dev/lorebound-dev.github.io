@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T16:28:42.789Z",
+ "generatedAt": "2026-11-29T22:51:53.992Z",
  "live": {
   "url": "https://lorebound-game.github.io/",
   "updatedAt": "2026-11-09T06:57:42Z",
@@ -1954,34 +1954,6 @@
    "goLive": false
   },
   {
-   "number": 143,
-   "kind": "request",
-   "by": "Joshua",
-   "title": "Haven: cozy raised starting camp and clearable land patches on the map",
-   "quote": "\"Ok what else, and how do we make it feel more ‘homey’. I think they starting area should be higher and there should be more clear area clearing costs and options built into the map, like you scroll to an area and there is a button with a cost, or a button with a lock if it’s too far outside the area. And pressing it will clear it mostly to add it to an area you can get resources and build.\"  \"Yes and figure out if we need to render any assets or no.\"",
-   "stage": "closed",
-   "waitingOn": null,
-   "forClaude": false,
-   "asks": [],
-   "openedAt": "2026-11-07T15:39:22Z",
-   "mergedAt": null,
-   "closedAt": "2026-11-08T19:13:34Z",
-   "liveAt": null,
-   "testAt": null,
-   "onTest": false,
-   "testIsCurrent": false,
-   "clashes": false,
-   "updatedAt": "2026-11-08T19:13:34Z",
-   "headSha": "591d3a29dcf45c2d8419bf8d2b1c56ecf8213bca",
-   "touchesGame": false,
-   "answers": false,
-   "requestStatus": "Waiting to be built",
-   "botState": "questions",
-   "botAt": null,
-   "lastCommit": null,
-   "goLive": false
-  },
-  {
    "number": 98,
    "kind": "request",
    "by": "Joshua",
@@ -2318,51 +2290,6 @@
   {
    "number": 175,
    "headSha": "23fb27d6d7cbcdff2bf9db1e3135685d5334690c",
-   "touchesGame": false,
-   "requestStatus": "",
-   "quote": "",
-   "botState": "",
-   "botAt": null
-  },
-  {
-   "number": 174,
-   "headSha": "b04e5cbd844121a7f0eebeec2bed56350d733f3c",
-   "touchesGame": false,
-   "requestStatus": "",
-   "quote": "",
-   "botState": "",
-   "botAt": null
-  },
-  {
-   "number": 173,
-   "headSha": "4935109011785926d72abfb93a07a27ecb7b00a9",
-   "touchesGame": false,
-   "requestStatus": "",
-   "quote": "",
-   "botState": "",
-   "botAt": null
-  },
-  {
-   "number": 172,
-   "headSha": "30fb86a0aa950f95c9d5aba6d30ca0659f27a4b1",
-   "touchesGame": false,
-   "requestStatus": "",
-   "quote": "",
-   "botState": "",
-   "botAt": null
-  },
-  {
-   "number": 171,
-   "headSha": "d1617b54f3238a7e94cdf3550df5876c6d5b5a38",
-   "touchesGame": false,
-   "requestStatus": "",
-   "quote": "",
-   "botState": "",
-   "botAt": null
-  },
-  {
-   "number": 170,
-   "headSha": "a249546e39fedb377cd9945da8abe49e122f05f8",
    "touchesGame": false,
    "requestStatus": "",
    "quote": "",
