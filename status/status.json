@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T20:46:52.387Z",
+ "generatedAt": "2026-12-03T21:37:38.850Z",
  "live": {
   "url": "https://lorebound-game.github.io/",
   "updatedAt": "2026-11-09T06:57:42Z",
@@ -52,6 +52,34 @@
   ]
  },
  "items": [
+  {
+   "number": 177,
+   "kind": "request",
+   "by": "Joshua",
+   "title": "Build standalone What If Shorts Studio MVP",
+   "quote": "I want a system like the Morrow Studio workflow: I supply one “What if ...?” premise and the AI researches it, writes code to create an original animated world, checks its rendered frames, fixes problems, and renders a vertical short with narration and captions. I don't want to touch the code. Use the existing repository as a subfolder; I am no longer pursuing LOREBOUND.",
+   "stage": "building",
+   "waitingOn": null,
+   "forClaude": false,
+   "asks": [],
+   "openedAt": "2026-12-03T03:20:29Z",
+   "mergedAt": null,
+   "closedAt": null,
+   "liveAt": null,
+   "testAt": null,
+   "onTest": false,
+   "testIsCurrent": false,
+   "clashes": false,
+   "updatedAt": "2026-12-03T21:26:22Z",
+   "headSha": "ec733a931b9989db41b8f5c6ac66cfcc1aece586",
+   "touchesGame": false,
+   "answers": false,
+   "requestStatus": "Built, ready to check",
+   "botState": "questions",
+   "botAt": "2026-12-03T21:26:22Z",
+   "lastCommit": null,
+   "goLive": false
+  },
   {
    "number": 162,
    "kind": "request",
@@ -1863,129 +1891,6 @@
    "goLive": false
   },
   {
-   "number": 177,
-   "kind": "request",
-   "by": "Joshua",
-   "title": "Build standalone What If Shorts Studio MVP",
-   "quote": "I want a system like the Morrow Studio workflow: I supply one “What if ...?” premise and the AI researches it, writes code to create an original animated world, checks its rendered frames, fixes problems, and renders a vertical short with narration and captions. I don't want to touch the code. Use the existing repository as a subfolder; I am no longer pursuing LOREBOUND.",
-   "stage": "questions",
-   "waitingOn": "both",
-   "forClaude": true,
-   "asks": [
-    {
-     "who": "noah",
-     "text": "Setting up Noah's PC as the studio computer: installing Node, FFmpeg, Python and Piper, downloading the studio's parts and the voice, and about 20 minutes of rendering per full-size short. Each step is in what-if-shorts-studio/NOAH-SETUP.md.",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "noah",
-     "text": "YouTube, when Joshua wants it: a free Google Cloud project on Joshua's account, with Joshua signing in himself (README, \"YouTube (optional)\").",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "noah",
-     "text": "Optional: letting the dashboard start Claude Code by itself, which uses Noah's Claude plan (README, \"Running the AI agent from the dashboard\").",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "noah",
-     "text": "Where the studio lives long-term. Merging this changes nothing in the game, but Joshua asked not to send it live. I suggest leaving it unmerged, and moving it to its own repository once it works on Noah's PC.",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "claude",
-     "text": "Once Noah OKs step 1 above, do the first run on his PC by following NOAH-SETUP.md:",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "claude",
-     "text": "Get the finished MP4 to Joshua privately: a Drive folder only Joshua and Noah can open, or a private upload once YouTube is set up. Video never goes in git.",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "note",
-     "text": "Noah's PC is the studio computer, as you chose. Nothing will be installed or rendered on it until Noah says yes to each step in NOAH-SETUP.md.",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "note",
-     "text": "Codex may now write code inside what-if-shorts-studio/ only, as you approved. Outside that folder, it still writes build requests.",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "note",
-     "text": "For the voice I suggest Piper with the en_US-ljspeech-high voice. Its recordings are public domain, and the voice collection is MIT. Piper itself is GPL-3.0, which doesn't limit what you do with the audio. I'd avoid the popular \"lessac\" voices for money-making videos, because their recordings have their own licence.",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "note",
-     "text": "I didn't assume the Windows voices are OK for commercial use. They still work as a fallback, but the studio marks them \"not checked\".",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "note",
-     "text": "YouTube uploads are always private in this version. You make a video public yourself in YouTube Studio. While the Google project is in \"Testing\", the sign-in ends after 7 days, so you tap Connect again. That's Google's rule.",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "note",
-     "text": "Google's pages say today that uploads from new projects aren't locked to private, and that the default limit is 100 uploads a day. The studio stays private anyway.",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "note",
-     "text": "By default, the dashboard can't start the AI agent by itself, so it can't cost money by accident. You copy one sentence into your agent. Noah can turn on a \"Run the AI agent\" button once he has checked which plan it uses.",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "note",
-     "text": "The roadmap comes after your first video: phone-friendly staging, then topic ideas, then scheduling with your approval, then read-only video stats. It has no public posting and nothing that starts on a timer.",
-     "at": "2026-12-03T20:33:04Z"
-    },
-    {
-     "who": "joshua",
-     "text": "Do you approve the demo's Sources and Script for the full-size render? The script changed today (the drop line and the 29 s length). Approvals are given in the studio's dashboard on Noah's PC, so Noah can approve for you once you say so here. The full-size render then runs on his PC.",
-     "at": "2026-12-03T20:45:00Z"
-    },
-    {
-     "who": "joshua",
-     "text": "Should the studio use Piper's public-domain voice instead of Microsoft David before anything is published? My suggestion: yes, with Noah's OK to install it.",
-     "at": "2026-12-03T20:45:00Z"
-    },
-    {
-     "who": "joshua",
-     "text": "How should finished videos reach you? My suggestion: a private Google Drive folder that only you and Noah can open, since videos stay out of git.",
-     "at": "2026-12-03T20:45:00Z"
-    },
-    {
-     "who": "claude",
-     "text": "Claude’s newest build didn’t run, because the pull request changed while it waited. Claude starts it again.",
-     "at": "2026-12-03T20:33:44Z"
-    }
-   ],
-   "openedAt": "2026-12-03T03:20:29Z",
-   "mergedAt": null,
-   "closedAt": null,
-   "liveAt": null,
-   "testAt": null,
-   "onTest": false,
-   "testIsCurrent": false,
-   "clashes": false,
-   "updatedAt": "2026-12-03T20:33:04Z",
-   "headSha": "ec733a931b9989db41b8f5c6ac66cfcc1aece586",
-   "touchesGame": false,
-   "answers": false,
-   "requestStatus": "Built, ready to check",
-   "botState": "questions",
-   "botAt": "2026-12-03T20:33:04Z",
-   "lastCommit": {
-    "joshua": false,
-    "relay": false,
-    "at": "2026-12-03T20:44:33Z"
-   },
-   "goLive": false
-  },
-  {
    "number": 178,
    "kind": "request",
    "by": "Joshua",
@@ -2208,21 +2113,6 @@
    "at": "2026-12-03T20:37:56Z",
    "kind": "test",
    "text": "The test site was updated with “Lower battlefield characters and enlarge bosses by 40%”, “Build compact Journey and Permanent Achievements Journal using real LOREBOUND data”, “Improve Adventure battlefield layout with shared nameplate and party frame”, “Unify team and Omnidex companion pages; approve Locations provisionally”, “Replace Tome-tier UI with one permanent numeric Portal progression”, “Use approved rarity-frame design and simplify Adventure Rift rail”, “Stage approved companion habitats on dev for mobile QA”, “Integrate approved 10 unique Auto Summon rarity rows”, “Integrate approved Rift Upgrades rarity art and subtle high-tier animation”, “Add approved Realm 2 companions to universal summoning and Omnidex”, “Haven 3.0–4.0: upgradeable town and endless connected frontier”, “Reduce empty space above expanded Party cards”, “Design guided progression companion power and achievements from owner references”, “Integrate approved 10-tier companion dock backgrounds”, “Reclaim Adventure screen space with all 10 Party cards in compact 5×2 grid”, “Refine Adventure: full-width companion cards and grounded battlefield”, “Use tutorial egg companion details; keep Omnidex read-only”, “Auto stops every pull when none checked; Rift cleanup, quest ribbon, retire Guardian Relics”, “Set 0.2-second Auto Summon and replace Tome opening with Rift spin-up”, “Rework Omnidex into universal collection and rarity pages”, “Preview approved Common companions in existing detail screen”, “Double-tap Party cards to swap pending companions directly”, “Double species mastery summon requirements and damage bonuses”, “Unify Rift rarity bars and clean up legacy Tome UI”, “Audit live and dev Realm 1 visuals before Realm 2”, “Polish DEV Rift controls, summon quantity footer and Party labels”, “Keep enemy and companions stationary when Party collapses”, “Add Codex Claim All discovery rewards and rarity completion bonuses”, “Implement approved QoL audit across summoning collection and mobile play”, “Replace Ascend with 25-hero rarity board for tap power”, “Replace Shardworks with a timed-egg Pet Farm and roaming pets”, “Rescue prologue and starter selection”, “Fix regular enemy visibility and quest overlap”, “Explain boss readiness failure and cleared-floor state”, “Unify Rift language and surface essential help”, “Make collection availability and completion honest”, “Show exact floor-clear bonuses and away earnings”"
-  },
-  {
-   "at": "2026-12-03T20:33:04Z",
-   "kind": "note",
-   "text": "Claude left notes for you on “Build standalone What If Shorts Studio MVP”"
-  },
-  {
-   "at": "2026-12-03T20:33:04Z",
-   "kind": "question",
-   "text": "Claude has a question for you about “Build standalone What If Shorts Studio MVP”"
-  },
-  {
-   "at": "2026-12-03T20:33:04Z",
-   "kind": "question",
-   "text": "Part of “Build standalone What If Shorts Studio MVP” is waiting for Noah’s OK"
   },
   {
    "at": "2026-12-03T20:13:30Z",
