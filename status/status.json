@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T03:21:10.413Z",
+ "generatedAt": "2026-12-03T03:57:58.345Z",
  "live": {
   "url": "https://lorebound-game.github.io/",
   "updatedAt": "2026-11-09T06:57:42Z",
@@ -58,10 +58,56 @@
    "by": "Joshua",
    "title": "Build standalone What If Shorts Studio MVP",
    "quote": "I want a system like the Morrow Studio workflow: I supply one “What if ...?” premise and the AI researches it, writes code to create an original animated world, checks its rendered frames, fixes problems, and renders a vertical short with narration and captions. I don't want to touch the code. Use the existing repository as a subfolder; I am no longer pursuing LOREBOUND.",
-   "stage": "building",
-   "waitingOn": null,
-   "forClaude": false,
-   "asks": [],
+   "stage": "questions",
+   "waitingOn": "both",
+   "forClaude": true,
+   "asks": [
+    {
+     "who": "joshua",
+     "text": "Who will run the AI agent part on a computer: Noah's PC with Claude Code, or your own? I suggest Noah's PC for the first run, since it already has Claude Code.",
+     "at": "2026-12-03T03:57:33Z"
+    },
+    {
+     "who": "joshua",
+     "text": "Your LOREBOUND rules tell Codex to write build requests and not code. The studio needs an agent that writes each short's research and scene. Should Codex be allowed to do that inside what-if-shorts-studio/ only? I suggest yes, inside that folder only.",
+     "at": "2026-12-03T03:57:33Z"
+    },
+    {
+     "who": "noah",
+     "text": "Merging this changes nothing in the game or the published site, because only what-if-shorts-studio/ and the request file change. But the go-live check would treat it like a game request, and Joshua said not to make it go live, so leave it unmerged until you and Joshua decide where the studio should live. My suggestion is its own repository once it works on Windows.",
+     "at": "2026-12-03T03:57:33Z"
+    },
+    {
+     "who": "claude",
+     "text": "Run the first Windows test on Noah's PC:",
+     "at": "2026-12-03T03:57:33Z"
+    },
+    {
+     "who": "note",
+     "text": "I used Three.js 3D scenes drawn frame by frame in a hidden Chrome window, then FFmpeg for the video. Everything is free and works offline. I'd keep this setup. Blender looks better but is a huge install and renders much more slowly.",
+     "at": "2026-12-03T03:57:33Z"
+    },
+    {
+     "who": "note",
+     "text": "The narration uses Windows' built-in voices, because they're offline and report exactly when each word is spoken, so the captions follow real speech. Before you earn money from a video, check that Microsoft's terms allow it. Piper is a free voice to consider later.",
+     "at": "2026-12-03T03:57:33Z"
+    },
+    {
+     "who": "note",
+     "text": "The studio doesn't call any paid AI service. The AI agent you already use does the research and writes the scene, and the studio checks its work. That keeps it free, but someone still has to run that agent on a computer with the studio set up.",
+     "at": "2026-12-03T03:57:33Z"
+    },
+    {
+     "who": "note",
+     "text": "The demo is 27 seconds, longer than the 20 to 23 seconds I first planned. At a normal speaking pace, the narration didn't fit any shorter. I'd keep shorts at 20 to 35 seconds.",
+     "at": "2026-12-03T03:57:33Z"
+    },
+    {
+     "who": "note",
+     "text": "The demo's hops get higher only by the real amount, about 0.3 m going to 0.6 m, so the effect is subtle on a phone. I'd try a bigger action next time, like a basketball shot or a jump off a step.",
+     "at": "2026-12-03T03:57:33Z"
+    }
+   ],
    "openedAt": "2026-12-03T03:20:29Z",
    "mergedAt": null,
    "closedAt": null,
@@ -70,14 +116,18 @@
    "onTest": false,
    "testIsCurrent": false,
    "clashes": false,
-   "updatedAt": "2026-12-03T03:20:29Z",
-   "headSha": "a004c4ad021c1347651877faa6bcd2c6e5c323c5",
+   "updatedAt": "2026-12-03T03:57:33Z",
+   "headSha": "92aa2b1d894ff0d6b2fa1bc22833d53596b463ce",
    "touchesGame": false,
    "answers": false,
-   "requestStatus": "Waiting to be built",
-   "botState": "",
-   "botAt": null,
-   "lastCommit": null,
+   "requestStatus": "Built, ready to check",
+   "botState": "questions",
+   "botAt": "2026-12-03T03:57:33Z",
+   "lastCommit": {
+    "joshua": false,
+    "relay": false,
+    "at": "2026-12-03T03:56:51Z"
+   },
    "goLive": false
   },
   {
@@ -2076,6 +2126,21 @@
   }
  ],
  "activity": [
+  {
+   "at": "2026-12-03T03:57:33Z",
+   "kind": "note",
+   "text": "Claude left notes for you on “Build standalone What If Shorts Studio MVP”"
+  },
+  {
+   "at": "2026-12-03T03:57:33Z",
+   "kind": "question",
+   "text": "Claude has a question for you about “Build standalone What If Shorts Studio MVP”"
+  },
+  {
+   "at": "2026-12-03T03:57:33Z",
+   "kind": "question",
+   "text": "Part of “Build standalone What If Shorts Studio MVP” is waiting for Noah’s OK"
+  },
   {
    "at": "2026-12-03T03:20:29Z",
    "kind": "asked",
