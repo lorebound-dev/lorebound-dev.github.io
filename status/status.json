@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T20:13:47.965Z",
+ "generatedAt": "2026-12-03T20:34:16.556Z",
  "live": {
   "url": "https://lorebound-game.github.io/",
   "updatedAt": "2026-11-09T06:57:42Z",
@@ -52,6 +52,114 @@
   ]
  },
  "items": [
+  {
+   "number": 177,
+   "kind": "request",
+   "by": "Joshua",
+   "title": "Build standalone What If Shorts Studio MVP",
+   "quote": "I want a system like the Morrow Studio workflow: I supply one “What if ...?” premise and the AI researches it, writes code to create an original animated world, checks its rendered frames, fixes problems, and renders a vertical short with narration and captions. I don't want to touch the code. Use the existing repository as a subfolder; I am no longer pursuing LOREBOUND.",
+   "stage": "questions",
+   "waitingOn": "noah",
+   "forClaude": true,
+   "asks": [
+    {
+     "who": "noah",
+     "text": "Setting up Noah's PC as the studio computer: installing Node, FFmpeg, Python and Piper, downloading the studio's parts and the voice, and about 20 minutes of rendering per full-size short. Each step is in what-if-shorts-studio/NOAH-SETUP.md.",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "noah",
+     "text": "YouTube, when Joshua wants it: a free Google Cloud project on Joshua's account, with Joshua signing in himself (README, \"YouTube (optional)\").",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "noah",
+     "text": "Optional: letting the dashboard start Claude Code by itself, which uses Noah's Claude plan (README, \"Running the AI agent from the dashboard\").",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "noah",
+     "text": "Where the studio lives long-term. Merging this changes nothing in the game, but Joshua asked not to send it live. I suggest leaving it unmerged, and moving it to its own repository once it works on Noah's PC.",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "claude",
+     "text": "Once Noah OKs step 1 above, do the first run on his PC by following NOAH-SETUP.md:",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "claude",
+     "text": "Get the finished MP4 to Joshua privately: a Drive folder only Joshua and Noah can open, or a private upload once YouTube is set up. Video never goes in git.",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "note",
+     "text": "Noah's PC is the studio computer, as you chose. Nothing will be installed or rendered on it until Noah says yes to each step in NOAH-SETUP.md.",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "note",
+     "text": "Codex may now write code inside what-if-shorts-studio/ only, as you approved. Outside that folder, it still writes build requests.",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "note",
+     "text": "For the voice I suggest Piper with the en_US-ljspeech-high voice. Its recordings are public domain, and the voice collection is MIT. Piper itself is GPL-3.0, which doesn't limit what you do with the audio. I'd avoid the popular \"lessac\" voices for money-making videos, because their recordings have their own licence.",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "note",
+     "text": "I didn't assume the Windows voices are OK for commercial use. They still work as a fallback, but the studio marks them \"not checked\".",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "note",
+     "text": "YouTube uploads are always private in this version. You make a video public yourself in YouTube Studio. While the Google project is in \"Testing\", the sign-in ends after 7 days, so you tap Connect again. That's Google's rule.",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "note",
+     "text": "Google's pages say today that uploads from new projects aren't locked to private, and that the default limit is 100 uploads a day. The studio stays private anyway.",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "note",
+     "text": "By default, the dashboard can't start the AI agent by itself, so it can't cost money by accident. You copy one sentence into your agent. Noah can turn on a \"Run the AI agent\" button once he has checked which plan it uses.",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "note",
+     "text": "The roadmap comes after your first video: phone-friendly staging, then topic ideas, then scheduling with your approval, then read-only video stats. It has no public posting and nothing that starts on a timer.",
+     "at": "2026-12-03T20:33:04Z"
+    },
+    {
+     "who": "claude",
+     "text": "Claude’s newest build didn’t run, because the pull request changed while it waited. Claude starts it again.",
+     "at": "2026-12-03T20:33:44Z"
+    }
+   ],
+   "openedAt": "2026-12-03T03:20:29Z",
+   "mergedAt": null,
+   "closedAt": null,
+   "liveAt": null,
+   "testAt": null,
+   "onTest": false,
+   "testIsCurrent": false,
+   "clashes": false,
+   "updatedAt": "2026-12-03T20:33:04Z",
+   "headSha": "17005810ea61c5b7198384948b482046872c709a",
+   "touchesGame": false,
+   "answers": false,
+   "requestStatus": "Built, ready to check",
+   "botState": "questions",
+   "botAt": "2026-12-03T20:33:04Z",
+   "lastCommit": {
+    "joshua": false,
+    "relay": false,
+    "at": "2026-12-03T20:32:23Z"
+   },
+   "goLive": false
+  },
   {
    "number": 162,
    "kind": "request",
@@ -1863,34 +1971,6 @@
    "goLive": false
   },
   {
-   "number": 177,
-   "kind": "request",
-   "by": "Joshua",
-   "title": "Build standalone What If Shorts Studio MVP",
-   "quote": "I want a system like the Morrow Studio workflow: I supply one “What if ...?” premise and the AI researches it, writes code to create an original animated world, checks its rendered frames, fixes problems, and renders a vertical short with narration and captions. I don't want to touch the code. Use the existing repository as a subfolder; I am no longer pursuing LOREBOUND.",
-   "stage": "building",
-   "waitingOn": null,
-   "forClaude": false,
-   "asks": [],
-   "openedAt": "2026-12-03T03:20:29Z",
-   "mergedAt": null,
-   "closedAt": null,
-   "liveAt": null,
-   "testAt": null,
-   "onTest": false,
-   "testIsCurrent": false,
-   "clashes": false,
-   "updatedAt": "2026-12-03T20:12:46Z",
-   "headSha": "2c87072d838bd8e749beb4480bb87440bc0021ce",
-   "touchesGame": false,
-   "answers": false,
-   "requestStatus": "Built, ready to check",
-   "botState": "finished",
-   "botAt": "2026-12-03T20:12:46Z",
-   "lastCommit": null,
-   "goLive": false
-  },
-  {
    "number": 178,
    "kind": "request",
    "by": "Joshua",
@@ -2104,6 +2184,16 @@
   }
  ],
  "activity": [
+  {
+   "at": "2026-12-03T20:33:04Z",
+   "kind": "note",
+   "text": "Claude left notes for you on “Build standalone What If Shorts Studio MVP”"
+  },
+  {
+   "at": "2026-12-03T20:33:04Z",
+   "kind": "question",
+   "text": "Part of “Build standalone What If Shorts Studio MVP” is waiting for Noah’s OK"
+  },
   {
    "at": "2026-12-03T20:13:30Z",
    "kind": "test",
