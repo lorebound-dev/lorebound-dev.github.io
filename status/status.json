@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T17:20:33.542Z",
+ "generatedAt": "2026-12-04T17:23:12.052Z",
  "live": {
   "url": "https://lorebound-game.github.io/",
   "updatedAt": "2026-11-09T06:57:42Z",
@@ -52,6 +52,59 @@
   ]
  },
  "items": [
+  {
+   "number": 177,
+   "kind": "request",
+   "by": "Joshua",
+   "title": "Build standalone What If Shorts Studio MVP",
+   "quote": "I want a system like the Morrow Studio workflow: I supply one “What if ...?” premise and the AI researches it, writes code to create an original animated world, checks its rendered frames, fixes problems, and renders a vertical short with narration and captions. I don't want to touch the code. Use the existing repository as a subfolder; I am no longer pursuing LOREBOUND.",
+   "stage": "questions",
+   "waitingOn": "noah",
+   "forClaude": true,
+   "asks": [
+    {
+     "who": "noah",
+     "text": "Getting the Floor Zero MP4 off Noah's PC into \"Final Videos\". Either Joshua shares that folder with Noah's Google account (Editor) and Noah's local session uploads it, or the delivery sign-in gets finished (studio delivery link / finish). Only Noah's PC has the file.",
+     "at": "2026-12-04T17:22:20Z"
+    },
+    {
+     "who": "noah",
+     "text": "Where the studio lives long-term. It's still in this pull request and must not go live with LOREBOUND.",
+     "at": "2026-12-04T17:22:20Z"
+    },
+    {
+     "who": "claude",
+     "text": "In Noah's local session, once the folder is shared with Noah (option A): upload Floor Zero (1080x1920).mp4 to \"Final Videos\", then post the exact file name and size here.",
+     "at": "2026-12-04T17:22:20Z"
+    },
+    {
+     "who": "claude",
+     "text": "Start The Well, the next twist story, from backlog/twist-stories-001.md, with more varied shots than Floor Zero.",
+     "at": "2026-12-04T17:22:20Z"
+    }
+   ],
+   "openedAt": "2026-12-03T03:20:29Z",
+   "mergedAt": null,
+   "closedAt": null,
+   "liveAt": null,
+   "testAt": null,
+   "onTest": false,
+   "testIsCurrent": false,
+   "clashes": false,
+   "updatedAt": "2026-12-04T17:22:20Z",
+   "headSha": "873171ca212c8a7c9c1a851fdac931c988fd4563",
+   "touchesGame": false,
+   "answers": false,
+   "requestStatus": "Built, ready to check",
+   "botState": "questions",
+   "botAt": "2026-12-04T17:22:20Z",
+   "lastCommit": {
+    "joshua": true,
+    "relay": false,
+    "at": "2026-12-04T03:18:49Z"
+   },
+   "goLive": false
+  },
   {
    "number": 162,
    "kind": "request",
@@ -1863,34 +1916,6 @@
    "goLive": false
   },
   {
-   "number": 177,
-   "kind": "request",
-   "by": "Joshua",
-   "title": "Build standalone What If Shorts Studio MVP",
-   "quote": "I want a system like the Morrow Studio workflow: I supply one “What if ...?” premise and the AI researches it, writes code to create an original animated world, checks its rendered frames, fixes problems, and renders a vertical short with narration and captions. I don't want to touch the code. Use the existing repository as a subfolder; I am no longer pursuing LOREBOUND.",
-   "stage": "building",
-   "waitingOn": null,
-   "forClaude": false,
-   "asks": [],
-   "openedAt": "2026-12-03T03:20:29Z",
-   "mergedAt": null,
-   "closedAt": null,
-   "liveAt": null,
-   "testAt": null,
-   "onTest": false,
-   "testIsCurrent": false,
-   "clashes": false,
-   "updatedAt": "2026-12-04T02:28:16Z",
-   "headSha": "873171ca212c8a7c9c1a851fdac931c988fd4563",
-   "touchesGame": false,
-   "answers": false,
-   "requestStatus": "Built, ready to check",
-   "botState": "questions",
-   "botAt": "2026-12-04T02:28:16Z",
-   "lastCommit": null,
-   "goLive": false
-  },
-  {
    "number": 178,
    "kind": "request",
    "by": "Joshua",
@@ -2104,6 +2129,11 @@
   }
  ],
  "activity": [
+  {
+   "at": "2026-12-04T17:22:20Z",
+   "kind": "question",
+   "text": "Part of “Build standalone What If Shorts Studio MVP” is waiting for Noah’s OK"
+  },
   {
    "at": "2026-12-04T03:20:46Z",
    "kind": "test",
