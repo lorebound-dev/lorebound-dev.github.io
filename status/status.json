@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T21:06:01.898Z",
+ "generatedAt": "2026-12-04T21:10:48.076Z",
  "live": {
   "url": "https://lorebound-game.github.io/",
   "updatedAt": "2026-11-09T06:57:42Z",
@@ -1891,11 +1891,6 @@
      "who": "claude",
      "text": "Start The Well, the next twist story, from backlog/twist-stories-001.md, with more varied shots than Floor Zero.",
      "at": "2026-12-04T17:22:20Z"
-    },
-    {
-     "who": "claude",
-     "text": "Joshua’s newest changes to it haven’t been built yet. Claude starts the build.",
-     "at": null
     }
    ],
    "openedAt": "2026-12-03T03:20:29Z",
@@ -1907,16 +1902,16 @@
    "testIsCurrent": false,
    "clashes": false,
    "updatedAt": "2026-12-04T17:22:20Z",
-   "headSha": "74bc7739b2e8609f2640585819f416c60071df0f",
+   "headSha": "d9ad27b507e9dc4569b7e661f15055a11367c1ee",
    "touchesGame": false,
    "answers": false,
    "requestStatus": "Built, ready to check",
    "botState": "questions",
    "botAt": "2026-12-04T17:22:20Z",
    "lastCommit": {
-    "joshua": true,
+    "joshua": false,
     "relay": false,
-    "at": "2026-12-04T21:03:49Z"
+    "at": "2026-12-04T21:09:06Z"
    },
    "goLive": false
   },
