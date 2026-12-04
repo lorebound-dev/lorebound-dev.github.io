@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T01:46:36.677Z",
+ "generatedAt": "2026-12-04T02:15:08.799Z",
  "live": {
   "url": "https://lorebound-game.github.io/",
   "updatedAt": "2026-11-09T06:57:42Z",
@@ -1869,7 +1869,7 @@
    "title": "Build standalone What If Shorts Studio MVP",
    "quote": "I want a system like the Morrow Studio workflow: I supply one “What if ...?” premise and the AI researches it, writes code to create an original animated world, checks its rendered frames, fixes problems, and renders a vertical short with narration and captions. I don't want to touch the code. Use the existing repository as a subfolder; I am no longer pursuing LOREBOUND.",
    "stage": "questions",
-   "waitingOn": "noah",
+   "waitingOn": "both",
    "forClaude": true,
    "asks": [
     {
@@ -1911,6 +1911,36 @@
      "who": "note",
      "text": "The starting templates for new jobs still use the old cinematic pieces. The AI agent's instructions say to switch to toy pieces. I'd update the templates once your first script shows which worlds you use most.",
      "at": "2026-12-04T01:26:59Z"
+    },
+    {
+     "who": "joshua",
+     "text": "Which idea should the first toy episode be: one of the eight below, a changed one, or your own script? Claude's picks are counting to a billion, the cat that grows to tiger size, and the hole through the Earth. The floor-is-lava one is the quickest to build, because the new kit already has the toy room and real hops.",
+     "at": "2026-12-04T02:10:51Z"
+    },
+    {
+     "who": "note",
+     "text": "What works on Shorts: comedy first, with one real fact as the punchline. Zack D. Films (narrated 3D \"what happens if\" videos) was #9 on YouTube's list of top US creators for 2025, and every video is something going wrong for someone, not a lesson. The basketball script put the physics where the joke should have been.",
+     "at": "2026-12-04T02:10:51Z"
+    },
+    {
+     "who": "note",
+     "text": "How to write one: open on the kid already in trouble, because the first second decides the swipe. Make it worse three times, then a twist, then stop. One number at most, and it's the joke. End so it loops back into the start. Big captions, so it works on mute.",
+     "at": "2026-12-04T02:10:51Z"
+    },
+    {
+     "who": "note",
+     "text": "Same kid, new story every time. YouTube won't pay for templated videos where the same thing happens each time, but a recurring character with different stories is fine.",
+     "at": "2026-12-04T02:10:51Z"
+    },
+    {
+     "who": "note",
+     "text": "The facts in the ideas are rough for now. The studio checks each one in its source list before a script goes ahead.",
+     "at": "2026-12-04T02:10:51Z"
+    },
+    {
+     "who": "claude",
+     "text": "Joshua’s newest changes to it haven’t been built yet. Claude starts the build.",
+     "at": null
     }
    ],
    "openedAt": "2026-12-03T03:20:29Z",
@@ -1922,16 +1952,16 @@
    "testIsCurrent": false,
    "clashes": false,
    "updatedAt": "2026-12-04T01:26:59Z",
-   "headSha": "c1c633db0cf7862dc5b24af3a5a1aa1ce5dffed0",
+   "headSha": "e686b3bad1b211a3dcf0d57af015a322d0af724c",
    "touchesGame": false,
    "answers": false,
    "requestStatus": "Built, ready to check",
    "botState": "questions",
    "botAt": "2026-12-04T01:26:59Z",
    "lastCommit": {
-    "joshua": false,
+    "joshua": true,
     "relay": false,
-    "at": "2026-12-04T01:26:21Z"
+    "at": "2026-12-04T02:14:29Z"
    },
    "goLive": false
   },
@@ -2150,6 +2180,11 @@
  ],
  "activity": [
   {
+   "at": "2026-12-04T02:14:30Z",
+   "kind": "behind",
+   "text": "Behind the scenes: “Content backlog 001: 30 ranked concepts + 7 production packages”"
+  },
+  {
    "at": "2026-12-04T01:29:58Z",
    "kind": "test",
    "text": "The test site was updated with “Lower battlefield characters and enlarge bosses by 40%”, “Build compact Journey and Permanent Achievements Journal using real LOREBOUND data”, “Improve Adventure battlefield layout with shared nameplate and party frame”, “Unify team and Omnidex companion pages; approve Locations provisionally”, “Replace Tome-tier UI with one permanent numeric Portal progression”, “Use approved rarity-frame design and simplify Adventure Rift rail”, “Stage approved companion habitats on dev for mobile QA”, “Integrate approved 10 unique Auto Summon rarity rows”, “Integrate approved Rift Upgrades rarity art and subtle high-tier animation”, “Add approved Realm 2 companions to universal summoning and Omnidex”, “Haven 3.0–4.0: upgradeable town and endless connected frontier”, “Reduce empty space above expanded Party cards”, “Design guided progression companion power and achievements from owner references”, “Integrate approved 10-tier companion dock backgrounds”, “Reclaim Adventure screen space with all 10 Party cards in compact 5×2 grid”, “Refine Adventure: full-width companion cards and grounded battlefield”, “Use tutorial egg companion details; keep Omnidex read-only”, “Auto stops every pull when none checked; Rift cleanup, quest ribbon, retire Guardian Relics”, “Set 0.2-second Auto Summon and replace Tome opening with Rift spin-up”, “Rework Omnidex into universal collection and rarity pages”, “Preview approved Common companions in existing detail screen”, “Double-tap Party cards to swap pending companions directly”, “Double species mastery summon requirements and damage bonuses”, “Unify Rift rarity bars and clean up legacy Tome UI”, “Audit live and dev Realm 1 visuals before Realm 2”, “Polish DEV Rift controls, summon quantity footer and Party labels”, “Keep enemy and companions stationary when Party collapses”, “Add Codex Claim All discovery rewards and rarity completion bonuses”, “Implement approved QoL audit across summoning collection and mobile play”, “Replace Ascend with 25-hero rarity board for tap power”, “Replace Shardworks with a timed-egg Pet Farm and roaming pets”, “Rescue prologue and starter selection”, “Fix regular enemy visibility and quest overlap”, “Explain boss readiness failure and cleared-floor state”, “Unify Rift language and surface essential help”, “Make collection availability and completion honest”, “Show exact floor-clear bonuses and away earnings”"
@@ -2158,6 +2193,11 @@
    "at": "2026-12-04T01:26:59Z",
    "kind": "note",
    "text": "Claude left notes for you on “Build standalone What If Shorts Studio MVP”"
+  },
+  {
+   "at": "2026-12-04T01:26:59Z",
+   "kind": "question",
+   "text": "Claude has a question for you about “Build standalone What If Shorts Studio MVP”"
   },
   {
    "at": "2026-12-04T01:26:59Z",
