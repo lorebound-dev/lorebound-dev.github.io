@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T02:25:13.176Z",
+ "generatedAt": "2026-12-04T02:29:05.900Z",
  "live": {
   "url": "https://lorebound-game.github.io/",
   "updatedAt": "2026-11-09T06:57:42Z",
@@ -52,6 +52,94 @@
   ]
  },
  "items": [
+  {
+   "number": 177,
+   "kind": "request",
+   "by": "Joshua",
+   "title": "Build standalone What If Shorts Studio MVP",
+   "quote": "I want a system like the Morrow Studio workflow: I supply one “What if ...?” premise and the AI researches it, writes code to create an original animated world, checks its rendered frames, fixes problems, and renders a vertical short with narration and captions. I don't want to touch the code. Use the existing repository as a subfolder; I am no longer pursuing LOREBOUND.",
+   "stage": "questions",
+   "waitingOn": "both",
+   "forClaude": true,
+   "asks": [
+    {
+     "who": "joshua",
+     "text": "After the narrated preview, do you approve the Sources and Script for \"What if you counted to a billion?\"? Noah clicks the approvals in the dashboard for you. My suggestion: watch the preview first, then approve. If the real voice means a line has to move, the Script approval is asked for again.",
+     "at": "2026-12-04T02:28:16Z"
+    },
+    {
+     "who": "noah",
+     "text": "The narrated preview of episode 1 on your PC (360×640, about 840 frames, probably under a minute): .\\studio timing you-counted-to-a-billion --voice, then .\\studio run you-counted-to-a-billion --smoke.",
+     "at": "2026-12-04T02:28:16Z"
+    },
+    {
+     "who": "noah",
+     "text": "After Joshua approves: the full-size render on your PC, .\\studio run you-counted-to-a-billion --final (about 840 frames at 1080×1920), then private delivery to Joshua through the Drive folder, once that sign-in is set up.",
+     "at": "2026-12-04T02:28:16Z"
+    },
+    {
+     "who": "noah",
+     "text": "Where the studio lives long-term. It's still in this pull request and must not go live with LOREBOUND.",
+     "at": "2026-12-04T02:28:16Z"
+    },
+    {
+     "who": "claude",
+     "text": "In Noah's local session, once he OKs item 1:",
+     "at": "2026-12-04T02:28:16Z"
+    },
+    {
+     "who": "claude",
+     "text": "After Joshua's approvals and Noah's OK:",
+     "at": "2026-12-04T02:28:16Z"
+    },
+    {
+     "who": "claude",
+     "text": "Start episode 2 (Cat at Tiger Size): check the size and DNA facts against sources, then write the script and toy scene. Don't wait for episode 3.",
+     "at": "2026-12-04T02:28:16Z"
+    },
+    {
+     "who": "note",
+     "text": "His oldest look is about 40, not an old man. Starting as a kid, 31.7 years only gets him to about 40, so an old man would overstate it. Grey hair, a grey beard and glasses still make the time jump clear. I'd keep it that way.",
+     "at": "2026-12-04T02:28:16Z"
+    },
+    {
+     "who": "note",
+     "text": "The punchline says \"about 31.7 years\" for counting nonstop at a pretend one number a second. Saying big numbers really takes longer, so the real answer would be much longer. The ledger says so, and the chip shows the pretend pace. I'd keep the narration short and not explain that out loud.",
+     "at": "2026-12-04T02:28:16Z"
+    },
+    {
+     "who": "note",
+     "text": "Cat at Tiger Size: the \"95.6% shared DNA\" figure from the pitch isn't checked yet. If I can't find it in a genome study, I'd swap it for a size or weight fact. The punchline will have one number, not two percentages.",
+     "at": "2026-12-04T02:28:16Z"
+    },
+    {
+     "who": "note",
+     "text": "Goldfish: I'll only say what a credible study shows. No exact number of months, and no \"all goldfish\".",
+     "at": "2026-12-04T02:28:16Z"
+    }
+   ],
+   "openedAt": "2026-12-03T03:20:29Z",
+   "mergedAt": null,
+   "closedAt": null,
+   "liveAt": null,
+   "testAt": null,
+   "onTest": false,
+   "testIsCurrent": false,
+   "clashes": false,
+   "updatedAt": "2026-12-04T02:28:16Z",
+   "headSha": "4429e62d2526da982b686a95ae2b0efb48952f60",
+   "touchesGame": false,
+   "answers": false,
+   "requestStatus": "Built, ready to check",
+   "botState": "questions",
+   "botAt": "2026-12-04T02:28:16Z",
+   "lastCommit": {
+    "joshua": false,
+    "relay": false,
+    "at": "2026-12-04T02:27:32Z"
+   },
+   "goLive": false
+  },
   {
    "number": 162,
    "kind": "request",
@@ -1863,34 +1951,6 @@
    "goLive": false
   },
   {
-   "number": 177,
-   "kind": "request",
-   "by": "Joshua",
-   "title": "Build standalone What If Shorts Studio MVP",
-   "quote": "I want a system like the Morrow Studio workflow: I supply one “What if ...?” premise and the AI researches it, writes code to create an original animated world, checks its rendered frames, fixes problems, and renders a vertical short with narration and captions. I don't want to touch the code. Use the existing repository as a subfolder; I am no longer pursuing LOREBOUND.",
-   "stage": "building",
-   "waitingOn": null,
-   "forClaude": false,
-   "asks": [],
-   "openedAt": "2026-12-03T03:20:29Z",
-   "mergedAt": null,
-   "closedAt": null,
-   "liveAt": null,
-   "testAt": null,
-   "onTest": false,
-   "testIsCurrent": false,
-   "clashes": false,
-   "updatedAt": "2026-12-04T02:19:08Z",
-   "headSha": "3d5fca0c421d8bcfdec64ec48076571629f524e2",
-   "touchesGame": false,
-   "answers": false,
-   "requestStatus": "Built, ready to check",
-   "botState": "finished",
-   "botAt": "2026-12-04T02:19:08Z",
-   "lastCommit": null,
-   "goLive": false
-  },
-  {
    "number": 178,
    "kind": "request",
    "by": "Joshua",
@@ -2104,6 +2164,21 @@
   }
  ],
  "activity": [
+  {
+   "at": "2026-12-04T02:28:16Z",
+   "kind": "note",
+   "text": "Claude left notes for you on “Build standalone What If Shorts Studio MVP”"
+  },
+  {
+   "at": "2026-12-04T02:28:16Z",
+   "kind": "question",
+   "text": "Claude has a question for you about “Build standalone What If Shorts Studio MVP”"
+  },
+  {
+   "at": "2026-12-04T02:28:16Z",
+   "kind": "question",
+   "text": "Part of “Build standalone What If Shorts Studio MVP” is waiting for Noah’s OK"
+  },
   {
    "at": "2026-12-04T02:24:58Z",
    "kind": "test",
