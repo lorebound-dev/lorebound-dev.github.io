@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:31:31.497Z",
+ "generatedAt": "2026-12-04T17:20:33.542Z",
  "live": {
   "url": "https://lorebound-game.github.io/",
   "updatedAt": "2026-11-09T06:57:42Z",
@@ -1868,111 +1868,10 @@
    "by": "Joshua",
    "title": "Build standalone What If Shorts Studio MVP",
    "quote": "I want a system like the Morrow Studio workflow: I supply one “What if ...?” premise and the AI researches it, writes code to create an original animated world, checks its rendered frames, fixes problems, and renders a vertical short with narration and captions. I don't want to touch the code. Use the existing repository as a subfolder; I am no longer pursuing LOREBOUND.",
-   "stage": "questions",
-   "waitingOn": "both",
-   "forClaude": true,
-   "asks": [
-    {
-     "who": "joshua",
-     "text": "After the narrated preview, do you approve the Sources and Script for \"What if you counted to a billion?\"? Noah clicks the approvals in the dashboard for you. My suggestion: watch the preview first, then approve. If the real voice means a line has to move, the Script approval is asked for again.",
-     "at": "2026-12-04T02:28:16Z"
-    },
-    {
-     "who": "noah",
-     "text": "The narrated preview of episode 1 on your PC (360×640, about 840 frames, probably under a minute): .\\studio timing you-counted-to-a-billion --voice, then .\\studio run you-counted-to-a-billion --smoke.",
-     "at": "2026-12-04T02:28:16Z"
-    },
-    {
-     "who": "noah",
-     "text": "After Joshua approves: the full-size render on your PC, .\\studio run you-counted-to-a-billion --final (about 840 frames at 1080×1920), then private delivery to Joshua through the Drive folder, once that sign-in is set up.",
-     "at": "2026-12-04T02:28:16Z"
-    },
-    {
-     "who": "noah",
-     "text": "Where the studio lives long-term. It's still in this pull request and must not go live with LOREBOUND.",
-     "at": "2026-12-04T02:28:16Z"
-    },
-    {
-     "who": "claude",
-     "text": "In Noah's local session, once he OKs item 1:",
-     "at": "2026-12-04T02:28:16Z"
-    },
-    {
-     "who": "claude",
-     "text": "After Joshua's approvals and Noah's OK:",
-     "at": "2026-12-04T02:28:16Z"
-    },
-    {
-     "who": "claude",
-     "text": "Start episode 2 (Cat at Tiger Size): check the size and DNA facts against sources, then write the script and toy scene. Don't wait for episode 3.",
-     "at": "2026-12-04T02:28:16Z"
-    },
-    {
-     "who": "note",
-     "text": "His oldest look is about 40, not an old man. Starting as a kid, 31.7 years only gets him to about 40, so an old man would overstate it. Grey hair, a grey beard and glasses still make the time jump clear. I'd keep it that way.",
-     "at": "2026-12-04T02:28:16Z"
-    },
-    {
-     "who": "note",
-     "text": "The punchline says \"about 31.7 years\" for counting nonstop at a pretend one number a second. Saying big numbers really takes longer, so the real answer would be much longer. The ledger says so, and the chip shows the pretend pace. I'd keep the narration short and not explain that out loud.",
-     "at": "2026-12-04T02:28:16Z"
-    },
-    {
-     "who": "note",
-     "text": "Cat at Tiger Size: the \"95.6% shared DNA\" figure from the pitch isn't checked yet. If I can't find it in a genome study, I'd swap it for a size or weight fact. The punchline will have one number, not two percentages.",
-     "at": "2026-12-04T02:28:16Z"
-    },
-    {
-     "who": "note",
-     "text": "Goldfish: I'll only say what a credible study shows. No exact number of months, and no \"all goldfish\".",
-     "at": "2026-12-04T02:28:16Z"
-    },
-    {
-     "who": "joshua",
-     "text": "What's a Short you couldn't swipe away from lately? A link or a quick description is enough, plus what hooked you.",
-     "at": "2026-12-04T03:20:47Z"
-    },
-    {
-     "who": "joshua",
-     "text": "By the end, what should people feel: laughing, \"wait, is that actually real?\", shocked, or something else?",
-     "at": "2026-12-04T03:20:47Z"
-    },
-    {
-     "who": "joshua",
-     "text": "Mostly a funny story with characters (like the \"In this world...\" Roblox ones), mostly a science \"what if\" where the idea is the star, or a mix?",
-     "at": "2026-12-04T03:20:47Z"
-    },
-    {
-     "who": "joshua",
-     "text": "How long: about 30 seconds, about a minute, or up to 2 minutes like a lot of the story Shorts?",
-     "at": "2026-12-04T03:20:47Z"
-    },
-    {
-     "who": "joshua",
-     "text": "Should it have a villain and a hero who wins with a clever trick, or keep it simpler?",
-     "at": "2026-12-04T03:20:47Z"
-    },
-    {
-     "who": "joshua",
-     "text": "Real facts in it (like \"falling through the Earth takes about 42 minutes\"), or pure made-up fun?",
-     "at": "2026-12-04T03:20:47Z"
-    },
-    {
-     "who": "joshua",
-     "text": "Same characters every episode (one kid, one family), or new ones each time?",
-     "at": "2026-12-04T03:20:47Z"
-    },
-    {
-     "who": "joshua",
-     "text": "Any premises you already like, or topics you never want?",
-     "at": "2026-12-04T03:20:47Z"
-    },
-    {
-     "who": "claude",
-     "text": "Joshua’s newest changes to it haven’t been built yet. Claude starts the build.",
-     "at": null
-    }
-   ],
+   "stage": "building",
+   "waitingOn": null,
+   "forClaude": false,
+   "asks": [],
    "openedAt": "2026-12-03T03:20:29Z",
    "mergedAt": null,
    "closedAt": null,
@@ -1988,11 +1887,7 @@
    "requestStatus": "Built, ready to check",
    "botState": "questions",
    "botAt": "2026-12-04T02:28:16Z",
-   "lastCommit": {
-    "joshua": true,
-    "relay": false,
-    "at": "2026-12-04T03:18:49Z"
-   },
+   "lastCommit": null,
    "goLive": false
   },
   {
@@ -2218,21 +2113,6 @@
    "at": "2026-12-04T02:30:10Z",
    "kind": "test",
    "text": "The test site was updated with “Lower battlefield characters and enlarge bosses by 40%”, “Build compact Journey and Permanent Achievements Journal using real LOREBOUND data”, “Improve Adventure battlefield layout with shared nameplate and party frame”, “Unify team and Omnidex companion pages; approve Locations provisionally”, “Replace Tome-tier UI with one permanent numeric Portal progression”, “Use approved rarity-frame design and simplify Adventure Rift rail”, “Stage approved companion habitats on dev for mobile QA”, “Integrate approved 10 unique Auto Summon rarity rows”, “Integrate approved Rift Upgrades rarity art and subtle high-tier animation”, “Add approved Realm 2 companions to universal summoning and Omnidex”, “Haven 3.0–4.0: upgradeable town and endless connected frontier”, “Reduce empty space above expanded Party cards”, “Design guided progression companion power and achievements from owner references”, “Integrate approved 10-tier companion dock backgrounds”, “Reclaim Adventure screen space with all 10 Party cards in compact 5×2 grid”, “Refine Adventure: full-width companion cards and grounded battlefield”, “Use tutorial egg companion details; keep Omnidex read-only”, “Auto stops every pull when none checked; Rift cleanup, quest ribbon, retire Guardian Relics”, “Set 0.2-second Auto Summon and replace Tome opening with Rift spin-up”, “Rework Omnidex into universal collection and rarity pages”, “Preview approved Common companions in existing detail screen”, “Double-tap Party cards to swap pending companions directly”, “Double species mastery summon requirements and damage bonuses”, “Unify Rift rarity bars and clean up legacy Tome UI”, “Audit live and dev Realm 1 visuals before Realm 2”, “Polish DEV Rift controls, summon quantity footer and Party labels”, “Keep enemy and companions stationary when Party collapses”, “Add Codex Claim All discovery rewards and rarity completion bonuses”, “Implement approved QoL audit across summoning collection and mobile play”, “Replace Ascend with 25-hero rarity board for tap power”, “Replace Shardworks with a timed-egg Pet Farm and roaming pets”, “Rescue prologue and starter selection”, “Fix regular enemy visibility and quest overlap”, “Explain boss readiness failure and cleared-floor state”, “Unify Rift language and surface essential help”, “Make collection availability and completion honest”, “Show exact floor-clear bonuses and away earnings”"
-  },
-  {
-   "at": "2026-12-04T02:28:16Z",
-   "kind": "note",
-   "text": "Claude left notes for you on “Build standalone What If Shorts Studio MVP”"
-  },
-  {
-   "at": "2026-12-04T02:28:16Z",
-   "kind": "question",
-   "text": "Claude has a question for you about “Build standalone What If Shorts Studio MVP”"
-  },
-  {
-   "at": "2026-12-04T02:28:16Z",
-   "kind": "question",
-   "text": "Part of “Build standalone What If Shorts Studio MVP” is waiting for Noah’s OK"
   },
   {
    "at": "2026-12-04T02:24:58Z",
