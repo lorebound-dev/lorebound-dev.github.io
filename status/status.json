@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T10:18:25.689Z",
+ "generatedAt": "2026-12-05T10:47:39.644Z",
  "live": {
   "url": "https://lorebound-game.github.io/",
   "updatedAt": "2026-11-09T06:57:42Z",
@@ -1902,7 +1902,7 @@
    "testIsCurrent": false,
    "clashes": false,
    "updatedAt": "2026-12-04T17:22:20Z",
-   "headSha": "2b99351587bccd50124887a6008cf8ac9083b46d",
+   "headSha": "8404b4f46cdbe15ef2e00a203b373d2cf7c7f6b8",
    "touchesGame": false,
    "answers": false,
    "requestStatus": "Built, ready to check",
@@ -1911,7 +1911,7 @@
    "lastCommit": {
     "joshua": false,
     "relay": false,
-    "at": "2026-12-05T10:16:15Z"
+    "at": "2026-12-05T10:47:06Z"
    },
    "goLive": false
   },
