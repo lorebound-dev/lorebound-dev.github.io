@@ -297,7 +297,7 @@
       "with": "others"
     }
   ],
-  "commit": "c391c879d5e9c86cbdd649ffa4f5d7f55755115c",
+  "commit": "ea2fe5f2eb873f58cb43754e9cece2230aa9bf73",
   "unusedResolutions": [
     "119-89-bound-mastery-hint",
     "122-109-auto-note-quantity",
@@ -305,5 +305,5 @@
     "164-78-rift-next-level",
     "164-97-stylesheets"
   ],
-  "at": "2026-12-07T12:33:50Z"
+  "at": "2026-12-07T13:44:44Z"
 }
