@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T17:37:57.902Z",
+ "generatedAt": "2026-12-24T21:27:50.779Z",
  "live": {
   "url": "https://lorebound-game.github.io/",
   "updatedAt": "2026-11-09T06:57:42Z",
@@ -1918,34 +1918,6 @@
     "relay": false,
     "at": "2026-12-06T03:46:20Z"
    },
-   "goLive": false
-  },
-  {
-   "number": 178,
-   "kind": "request",
-   "by": "Joshua",
-   "title": "What If Shorts Studio — production milestone",
-   "quote": "noahs computer, yes, and lets continue",
-   "stage": "closed",
-   "waitingOn": null,
-   "forClaude": false,
-   "asks": [],
-   "openedAt": "2026-12-03T20:10:43Z",
-   "mergedAt": null,
-   "closedAt": "2026-12-03T20:11:31Z",
-   "liveAt": null,
-   "testAt": null,
-   "onTest": false,
-   "testIsCurrent": false,
-   "clashes": false,
-   "updatedAt": "2026-12-03T20:11:31Z",
-   "headSha": "5debace9c8dd1f6594db687aeec823527f2a0e26",
-   "touchesGame": false,
-   "answers": false,
-   "requestStatus": "Waiting to be built",
-   "botState": "finished",
-   "botAt": "2026-12-03T20:11:30Z",
-   "lastCommit": null,
    "goLive": false
   },
   {
